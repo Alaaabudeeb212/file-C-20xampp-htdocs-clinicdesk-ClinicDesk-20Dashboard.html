@@ -1,0 +1,194 @@
+/* خلفية الصفحة */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9; /* خلفية رمادية فاتحة مريحة للعين */
+    margin: 20px;
+    color: #333;
+}
+
+/* العناوين */
+h2 {
+    text-align: center;
+    margin-top: 40px;
+    color: #444;
+}
+
+/* البوكسات الخاصة بالمخططات والجداول */
+.chart-box, .table-box {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px auto;
+    width: 80%;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* الجداول */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-size: 15px;
+}
+
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+table th {
+    background-color: #34495e; /* لون داكن أنيق */
+    color: #fff;
+}
+
+table tr:nth-child(even) {
+    background-color: #f2f2f2; /* صفوف متناوبة */
+}
+
+table tr:hover {
+    background-color: #e6f7ff; /* تمييز عند المرور بالماوس */
+}
+
+/* البوكسات الملونة (Doctors, Patients, Appointments, Prescriptions) */
+.stats-container .stat-box {
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    margin: 10px;
+    color: #fff;
+}
+
+/* ألوان الأقسام */
+.stats-container .stat-box:nth-child(1) {
+    background-color: #3498db !important; /* أزرق */
+}
+.stats-container .stat-box:nth-child(2) {
+    background-color: #2ecc71 !important; /* أخضر */
+}
+.stats-container .stat-box:nth-child(3) {
+    background-color: #e67e22 !important; /* برتقالي */
+}
+.stats-container .stat-box:nth-child(4) {
+    background-color: #e74c3c !important; /* أحمر */
+}
+/* تخصيص ألوان المخططات */
+.chart-doctors {
+    background-color: #3498db !important;
+}
+.chart-patients {
+    background-color: #2ecc71 !important;
+}
+.chart-appointments {
+    background-color: #e67e22 !important;
+}
+.chart-prescriptions {
+    background-color: #e74c3c !important;
+}
+
+/* تحسين شكل العناوين فوق المخططات */
+.chart-box h3 {
+    text-align: center;
+    color: #444;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+.charts-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* صف فيه عمودين */
+    gap: 20px; /* مسافة بين المخططات */
+    margin-top: 30px;
+}
+.chart-box {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+body {
+    font-family: 'Tahoma', sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 20px;
+}
+
+.stats-container {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 30px;
+}
+
+.stat-box {
+    background: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    width: 20%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.stat-box h3 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.count-number {
+    font-size: 28px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.table-box {
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.table-box table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table-box th, .table-box td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+.table-box th {
+    background: #3498db;
+    color: #fff;
+}
+
+.chart-box {
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+body.dark-mode {
+    background: #1e1e1e;
+    color: #f4f4f4;
+}
+
+.dark-mode .stat-box {
+    background: #2c2c2c;
+    color: #f4f4f4;
+}
+
+.dark-mode .table-box {
+    background: #2c2c2c;
+    color: #f4f4f4;
+}
+
+.dark-mode .chart-box {
+    background: #2c2c2c;
+    color: #f4f4f4;
+}
